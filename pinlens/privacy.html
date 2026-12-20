@@ -26,7 +26,7 @@
     "name": "PinLens: GPS Map Camera Geotag",
     "operatingSystem": "Android",
     "applicationCategory": "PhotographyApplication",
-    "description": "Free GPS map camera for Android. Stamp a live map, address, GPS coordinates, date and time on photos and videos, with 5 templates, compass, weather, altitude, Plus Code, UTM and MGRS. Export PDF photo reports and KMZ/KML for Google Earth.",
+    "description": "Free GPS map camera for Android. Stamp a street map, address, GPS coordinates, date and time on photos and videos, with 7 stamp styles, compass, weather, altitude, Plus Code, UTM and MGRS. Export PDF photo reports and KMZ/KML for Google Earth.",
     "url": "https://play.google.com/store/apps/details?id=com.thequeststudio.pinlens.gpsmapcamera.geotag",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.thequeststudio.pinlens.gpsmapcamera.geotag",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
@@ -117,7 +117,7 @@
     </div>
 
     <h1>PinLens Privacy Policy</h1>
-    <p class="updated">Last updated 14 December 2026 · PinLens for Android, by The Quest Studio</p>
+    <p class="updated">Last updated 20 December 2026 · PinLens for Android, by The Quest Studio</p>
     <p class="lede">PinLens is a free camera app for Android. It stamps a map, the address, GPS coordinates, the date and time, and other details you choose onto your photos and videos. There is no account and no sign-in. This policy explains, in plain words, what information the app uses, where it goes, and the choices you have.</p>
 
     <h2>The short version</h2>
@@ -154,11 +154,11 @@
     <p>The app has no server of its own. To fill in the stamp, it sends only what each service needs, directly from your phone, over an encrypted connection where the service supports it:</p>
     <ul>
       <li><strong>Address lookup.</strong> The app uses Android’s built-in geocoder to turn your coordinates into a place name and address. Android sends the coordinates to the geocoding service installed on your phone, which on most phones is provided by Google. If you turn off both the place name and the address in Stamp settings, no lookup is made.</li>
-      <li><strong>Map on the stamp.</strong> The map image is loaded with the Google Maps SDK for Android, which sends the map area around your location to Google. According to Google, the Maps SDK also collects request details (such as phone model, Android version and SDK version), crash reports from its own code, your IP address and a pseudonymous Maps SDK identifier, to run and improve Google services. You can turn the map off in Stamp settings.</li>
+      <li><strong>Map on the stamp.</strong> The street map is loaded from OpenFreeMap (<a href="https://openfreemap.org">openfreemap.org</a>), which serves maps made from OpenStreetMap data. To draw the map, the app requests the map tiles for the area around your location, so OpenFreeMap and its hosting providers receive which area was requested and, as with any internet request, your IP address. The app does not send your name, your photos or any identifier. You can turn the map off in Stamp settings, or choose a stamp style without a map; then no map request is made.</li>
       <li><strong>Weather.</strong> Only if you turn on a weather detail (weather, humidity, pressure or wind), the app asks the Norwegian Meteorological Institute (MET Norway, <a href="https://api.met.no">api.met.no</a>) for the forecast. It sends your coordinates rounded to two decimal places, which is about 1 km, plus the app’s name and website as MET Norway requires. Results are kept in the app’s memory for up to 30 minutes so the request is not repeated.</li>
       <li><strong>Finding your location.</strong> On phones with Google Play services, the app gets your location from Google’s fused location provider. How Google handles location on your phone is set by your phone’s Google and location settings.</li>
     </ul>
-    <p>Each provider handles data under its own terms: see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the terms of service at <a href="https://api.met.no">api.met.no</a>.</p>
+    <p>Each provider handles data under its own terms: see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, the <a href="https://openfreemap.org/privacy/">OpenFreeMap Privacy Policy</a> and the terms of service at <a href="https://api.met.no">api.met.no</a>.</p>
 
     <h2>What stays on your phone</h2>
     <p>The following stays on your device and is never sent to us:</p>
@@ -190,7 +190,7 @@
     <p>We do not receive your data, so we do not share or sell it. The only parties that receive anything are the services listed under “Online services the app uses”, and only the data described there.</p>
 
     <h2>How long data is kept</h2>
-    <p>Everything on your phone stays until you delete it, clear the app’s data or uninstall the app. Uninstalling removes the app’s private data, but not the photos and videos in your gallery, which are yours. Data received by Google and MET Norway is kept under their own retention rules.</p>
+    <p>Everything on your phone stays until you delete it, clear the app’s data or uninstall the app. Uninstalling removes the app’s private data, but not the photos and videos in your gallery, which are yours. Data received by Google, OpenFreeMap and MET Norway is kept under their own retention rules.</p>
 
     <h2>Children</h2>
     <p>PinLens is made for a general audience and is not directed at children under 13. We do not knowingly collect personal information from anyone, including children.</p>
