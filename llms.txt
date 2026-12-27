@@ -1,0 +1,302 @@
+# The Quest Studio
+
+> The Quest Studio is an independent Android app developer in India. Its apps are free on Google Play.
+
+Website: https://veeresh-mr.github.io/
+Contact: queststudio.team@gmail.com
+
+## Apps
+
+- [Kannada Calendar 2027 Panchang](https://veeresh-mr.github.io/kannada-calendar/): The Kannada wall calendar and daily Panchanga, calculated for your own town or village. Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.kannadacalendar.panchanga.horoscope
+- [PDF Reader & Editor - Velto](https://veeresh-mr.github.io/velto/): Read, edit and scan PDFs on your phone, with documents, spreadsheets and presentations in the same app. Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.velto
+- [Neet Quest: NEET PYQ & Mocks](https://veeresh-mr.github.io/neetquest/): A serious NEET question bank in your pocket, with mock tests that show exactly where your marks are leaking. Google Play: https://play.google.com/store/apps/details?id=com.neetquest.app
+- [Arrow Paint: Pixel Art Puzzle](https://veeresh-mr.github.io/arrow-paint/): Tap the arrows away and watch every level paint a pixel-art picture. Calm, clever and fully playable offline. Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.arrowpuzzle.pixelart.offline.game
+
+## Kannada Calendar 2027 Panchang
+
+Also known as: ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್ 2027 ಪಂಚಾಂಗ, Kannada Calendar 2027, Kannada Panchanga 2027
+Category: Lifestyle · Panchanga & astrology
+Price: Free
+Web page: https://veeresh-mr.github.io/kannada-calendar/
+Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.kannadacalendar.panchanga.horoscope
+
+Kannada Calendar 2027 is a free Kannada calendar, Panchanga and horoscope app made for Karnataka. It calculates the Panchanga for your own town or village from over 41,000 places: tithi, nakshatra, Rahu Kala, sunrise and good times. It shows festivals, vratas and your town’s own jatres, with temple photos sent by people from that town. It also has daily Rashi bhavishya, a free 22-page Janma Kundli (jathaka) PDF, 36-guna marriage matching, 26 stotras in Kannada script, greeting cards and HD wallpapers. Kannada and English, the Panchanga works offline, and no sign-in is needed.
+
+### What makes it different
+
+- Panchanga calculated for your exact town or village
+- Your town’s jatres, rathotsavas and temple photos, sent by people from that town and checked by our team before anyone sees them
+- Send a village festival, a photo or a correction from inside the app, follow it under “My contributions” and read our team’s replies there
+- Free 22-page Janma Kundli PDF, with readings in simple words
+- Planet positions checked against astronomical reference data (within 0.01°); festival dates checked against published panchangas
+
+### Printed-panchanga calendar
+
+- Weekday blocks with Rahu Kala and Gulika times, masa, paksha and tithi on every date
+- Printed-panchanga month sheet, plus wall and grid layouts
+- Festival days highlighted, Hunnime (Purnima) and Amavasye (Amavasya) marked with the moon
+- A “Special days” box with the month’s festivals and vrata dates
+- An original painting for every month, and a new devotional painting each time you open the app
+
+### Today’s Panchanga
+
+- Tithi, nakshatra, yoga and karana with exact ending times
+- Sunrise, sunset, moonrise and moonset for your own town or village
+- Rahu Kala, Yamaganda, Gulika, Durmuhurta, Brahma and Abhijit Muhurta
+- Samvatsara, ayana, ritu, lunar and solar month, Dhanurmasa and Chaturmasa
+- The Moon as it looks today, with how much of it is lit
+
+### Good times and special days
+
+- Gowri Panchanga, Choghadiya, Hora and Shivalikhita for the day and the night
+- Guru Pushya, Amrita Siddhi, Sarvartha Siddhi, Dwipushkar, Tripushkar and Ravi Yoga, with the next date
+- Bhadra and Panchaka times, shown with Rahu Kala
+- A “Good days” list for the whole year
+
+### Festivals
+
+- Ugadi, Varamahalakshmi, Gowri–Ganesha, Dasara, Deepavali, Sankranti and more
+- Ekadashi, Sankashti with moonrise time, Hunnime, Amavasye and Pradosha
+- Jatres and rathotsavas near your town, on the dates the temples announce
+- Add your own village festival once, and it shows every year
+- Greeting cards with your name for Sankranti, Ugadi, Ganesha Chaturthi and Deepavali
+
+### Wallpapers and town photos
+
+- HD wallpapers of deities, festivals, nature, Kannada sayings and rangoli
+- Set on your home or lock screen in one tap, with a lock-screen preview
+- Downloaded only when you open them, so the app stays small
+- Photos of your town’s temple and jatre, shared by people from your town
+
+### Rashi bhavishya and free Kundli
+
+- Today’s, this month’s and this year’s Rashi bhavishya (horoscope), with Chandrashtama dates and Sade Sati status
+- Free 22-page Janma Kundli (jathaka) PDF in Kannada or English: Rasi and Navamsa charts, planets, houses, Vimshottari dasha and bhuktis
+- Your nature, the yogas in your chart and what your current dasha means
+- Readings for education, career, money, love, marriage, health, family and travel
+- For astrologers: the 16 divisional charts, Ashtakavarga, Bhava phala and Yogini dasha
+
+### Marriage matching
+
+- 36-guna Ashtakoota from birth details, or just the birth star and rashi
+- Nadi, Bhakoot and Gana dosha, with the classical exceptions
+- Kuja dosha check for the bride and the groom
+
+### Notifications you choose
+
+- A morning Panchanga with the day’s tithi, nakshatra and Rahu Kala
+- Optional alerts before Rahu Kala and the day’s best time
+- Optional reminders the evening before Hunnime, Amavasye, Ekadashi and festivals
+- Home-screen widgets with today’s date and Panchanga
+
+### Stotras, notes and sharing
+
+- 26 stotras in Kannada script: Vishnu and Lalitha Sahasranama, Hanuman Chalisa, Sri Suktam, Durga Suktam, Suprabhatam and more
+- Save birthdays, poojas and reminders on any date
+- Share the day’s Panchanga on WhatsApp as a picture
+- Spotted a wrong date? Tell us in one tap and it is corrected for everyone
+
+### Privacy
+
+All calculations happen on your phone. Your birth details and notes are never uploaded. Photos, festivals and messages are sent only when you choose to send them, and you can ask us to delete them. A short ad from Google AdMob is shown before a Kundli is created, before a matching result and to unlock wallpapers for the day.
+
+### Questions
+
+Q: Is there a free Kannada calendar app with the daily Panchanga?
+A: Yes. Kannada Calendar 2027 by The Quest Studio is free on Google Play. It shows the daily Panchanga in Kannada or English: tithi, nakshatra, yoga, karana, Rahu Kala, Yamaganda, Gulika, sunrise and sunset, festivals and Rashi bhavishya. No sign-in is needed.
+
+Q: Are the timings correct for my village?
+A: Sunrise, Rahu Kala and every other timing is calculated for the place you choose, from over 41,000 towns and villages in Karnataka, such as Bengaluru, Mysuru, Hubballi, Mangaluru, Belagavi and Kalaburagi.
+
+Q: Where do I see today’s Rahu Kala?
+A: Open the app: today’s Panchanga shows Rahu Kala, Yamaganda and Gulika Kala for your town. Rahu Kala is also printed on every weekday of the calendar, and you can turn on an alert before it starts.
+
+Q: How do I find Hunnime (Purnima) and Amavasye (Amavasya) dates?
+A: They are marked with a moon on the calendar. Tap the date to see the tithi with its ending time, and turn on a reminder for the evening before.
+
+Q: Can I get my Janma Kundli (jathaka) as a PDF for free?
+A: Yes. Enter the date, time and place of birth to get a free 22-page Janma Kundli PDF in Kannada or English, with Rasi and Navamsa charts, planets, houses, Vimshottari dasha and readings in simple words. A short ad is shown first.
+
+Q: Does it have jathaka matching for marriage?
+A: Yes. Marriage matching uses the 36-guna Ashtakoota method from both birth details, or from just the birth star and rashi, with Nadi, Bhakoot and Gana dosha and a Kuja dosha check.
+
+Q: Can I add my village jatre or temple photos?
+A: Yes. Send a village festival, a temple or jatre photo, or a date correction from inside the app. Our team checks it before anyone sees it, and you can follow it and read our replies under “My contributions”.
+
+Q: Does Kannada Calendar work without the internet?
+A: Yes. The calendar, Panchanga, festivals, Rashi readings and stotras work offline. Wallpapers and town photos need a connection, and so do creating a Kundli and checking a match, because a short ad is shown first.
+
+Q: How are the timings calculated?
+A: Timings use the Drik method and Lahiri ayanamsa. Planet positions are checked against astronomical reference data to within 0.01°, and festival dates are checked against published panchangas.
+
+Q: Which tradition do the festival dates follow?
+A: Festival dates follow the Smarta tradition. Some families, mathas and temples follow other traditions, so a festival may fall a day apart.
+
+Q: Is my birth information uploaded anywhere?
+A: No. The birth details you enter for a Kundli or for marriage matching are used only on your phone. Details typed in for matching are not saved at all.
+
+## PDF Reader & Editor - Velto
+
+Category: Productivity · PDF tools
+Price: Free
+Web page: https://veeresh-mr.github.io/velto/
+Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.velto
+
+Velto is a free PDF reader, PDF editor and PDF scanner for Android. Read PDFs aloud with word-by-word highlighting, scan paper to PDF, sign, merge, compress and convert, and open documents, spreadsheets and presentations. Every PDF tool works offline, there is no account, and your files never leave your phone.
+
+### PDF reader and viewer
+
+- Fast viewer with sharp text at every zoom level
+- Read aloud: text to speech that highlights each word as it is spoken
+- Night reading, bookmarks, search inside a PDF, resume where you stopped
+- Opens PDFs shared from chat and email apps
+
+### Scan to PDF
+
+- Scan documents, notes and receipts with your camera
+- Automatic edge detection, crop and straighten
+- OCR makes scans searchable, so you can copy the text
+
+### PDF editor
+
+- Highlight, draw and annotate
+- Add text and sticky notes anywhere on a page
+- Draw your signature once and reuse it on any document
+- Watermark, page numbers and crop margins
+
+### Every PDF tool
+
+- Merge, split, extract and delete pages
+- Reorder and rotate pages by dragging
+- Compress PDFs, image to PDF, PDF to image and PDF to text
+- Remove the password from a PDF you can already open
+
+### Docs, Sheets and Slides
+
+- Documents (.docx, .doc, .rtf, .txt) open on their real pages and can be edited
+- Spreadsheets (.xlsx, .xls, .csv) with formulas, sorting and several sheets
+- Presentations (.pptx, .ppt) slide by slide
+- Save any of them as a PDF in one tap
+
+### Private and secure
+
+- Every PDF tool runs on your phone and works offline
+- No account and no sign-in; your files are never uploaded
+- Lock the app, or a single PDF, with a PIN or fingerprint
+
+### Privacy
+
+Velto has no server and no upload path. Documents are opened, edited and saved only on your phone. One small banner ad sits at the foot of the reading screen.
+
+### Questions
+
+Q: Is there a free PDF reader for Android that works offline?
+A: Yes. Velto is a free Android PDF reader, editor and scanner. Every PDF tool runs on the phone and works offline, with no account or sign-in.
+
+Q: How do I make my phone read a PDF out loud?
+A: Open the PDF in Velto and tap Listen. It reads the document aloud using your phone’s own voice and highlights each word as it is spoken.
+
+Q: How can I merge PDF files on Android for free?
+A: In Velto, open Tools, choose Merge, pick the PDFs in order and save. The merge happens on your phone, so nothing is uploaded.
+
+Q: Does Velto upload my PDFs anywhere?
+A: No. Velto has no server and no upload path. Documents are opened, edited and saved only on your phone.
+
+## Neet Quest: NEET PYQ & Mocks
+
+Category: Education · NEET preparation
+Price: Free with ads
+Web page: https://veeresh-mr.github.io/neetquest/
+Google Play: https://play.google.com/store/apps/details?id=com.neetquest.app
+
+NeetQuest puts 2.35 lakh+ practice questions, 27 years of solved previous papers and full 720-mark mock tests in your pocket, and shows you, chapter by chapter, where your marks are leaking. Practice keeps working on patchy mobile data.
+
+### What is inside
+
+- 2.35 lakh+ practice questions across Physics, Chemistry, Botany and Zoology
+- 27 years of previous year papers, 2000 to 2026, every question solved
+- Full 720-mark mock tests with real exam timing and +4/−1 marking
+- 31,000+ flashcards, 900+ mnemonics and 83 chapters
+
+### Fast, even on weak data
+
+- Questions open instantly
+- Practice, past papers and mock tests keep working on patchy mobile data
+- A connection is needed only to sign in and sync your progress
+
+### Practice your way
+
+- Pick a chapter and choose 10 questions, 30, or everything left in it
+- Short sessions before class or a long grind at night
+
+### Know where you stand
+
+- An estimated All India Rank after every mock, from published score-to-rank data
+- A chapter-wise breakdown of where you lose marks
+- Export a full PDF report to keep or show a teacher
+
+### Build the habit
+
+- Daily missions, streaks, XP, levels and badges
+- A leaderboard against other aspirants
+
+### Free and Premium
+
+- The question bank, previous papers, mock tests and flashcards are free, supported by ads
+- Premium removes ads and adds Deep Analytics
+- Subscriptions renew through Google Play and can be cancelled any time
+
+### Privacy
+
+NeetQuest uses an account only to save and sync your progress. It is an independent study app, not affiliated with NTA, NCERT or any examination body.
+
+## Arrow Paint: Pixel Art Puzzle
+
+Category: Game · Puzzle
+Price: Free to play
+Web page: https://veeresh-mr.github.io/arrow-paint/
+Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.arrowpuzzle.pixelart.offline.game
+
+Every arrow carries paint. Tap it, watch it fly off the board and splash its colour into a pixel-art picture. Find the right order, clear the board and bring a new picture to life every level.
+
+### Tap, launch, paint
+
+- Tap an arrow and it flies off in the direction it points
+- Each arrow paints a part of the picture
+- Plan your moves: a blocked arrow costs a heart
+- Clear the board and earn 3 stars
+
+### Brain teaser meets relaxing art
+
+- Hundreds of levels, from calm and easy to super hard
+- Surprise twists with Mystery, Ice and Bomb arrows
+- Chain fast moves into satisfying combos
+- Hints and extra Slots when you get stuck
+
+### Boss levels and Daily Challenge
+
+- Boss levels with giant pictures to paint
+- A fresh Daily Challenge every day
+- A special Trophy Gold skin each month
+
+### Collect a world of pixel art
+
+- Themed albums with cute animals, yummy treats and more
+- Complete albums for big coin rewards
+- Replay favourite levels for a perfect clear
+
+### Make it yours
+
+- Pixel Studio: draw your own pixel art and turn it into a puzzle
+- Endless mode: board after board, beat your high score
+- Arrow skins, trails, tile patterns, scenes and sound packs
+
+### Play offline
+
+- Play anywhere: on the train, on a flight or in bed
+- Quick levels for any spare minute
+- Calm music, satisfying sounds and gentle vibration
+
+### Privacy
+
+There is no account. Your progress is saved on your phone. The game is free and supported by ads from Google AdMob.
