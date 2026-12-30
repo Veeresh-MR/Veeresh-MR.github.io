@@ -7,20 +7,20 @@ Contact: queststudio.team@gmail.com
 
 ## Apps
 
-- [Kannada Calendar 2027 Panchang](https://veeresh-mr.github.io/kannada-calendar/): The Kannada wall calendar and daily Panchanga, calculated for your own town or village. Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.kannadacalendar.panchanga.horoscope
+- [Kannada Calendar 2027 Panchang](https://veeresh-mr.github.io/kannada-calendar/): The Kannada calendar and daily Panchanga for your own town or village. Just ask a question and get the answer in seconds. Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.kannadacalendar.panchanga.horoscope
 - [PDF Reader & Editor - Velto](https://veeresh-mr.github.io/velto/): Read, edit and scan PDFs on your phone, with documents, spreadsheets and presentations in the same app. Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.velto
 - [Neet Quest: NEET PYQ & Mocks](https://veeresh-mr.github.io/neetquest/): A serious NEET question bank in your pocket, with mock tests that show exactly where your marks are leaking. Google Play: https://play.google.com/store/apps/details?id=com.neetquest.app
 - [Arrow Paint: Pixel Art Puzzle](https://veeresh-mr.github.io/arrow-paint/): Tap the arrows away and watch every level paint a pixel-art picture. Calm, clever and fully playable offline. Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.arrowpuzzle.pixelart.offline.game
 
 ## Kannada Calendar 2027 Panchang
 
-Also known as: ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್ 2027 ಪಂಚಾಂಗ, Kannada Calendar 2027, Kannada Panchanga 2027
+Also known as: ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್ 2027 ಪಂಚಾಂಗ, Kannada Calendar 2027, Kannada Panchanga 2027, Ask Panchanga, ಪಂಚಾಂಗ ಕೇಳಿ
 Category: Lifestyle · Panchanga & astrology
 Price: Free
 Web page: https://veeresh-mr.github.io/kannada-calendar/
 Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.kannadacalendar.panchanga.horoscope
 
-Kannada Calendar 2027 is a free Kannada calendar, Panchanga and horoscope app made for Karnataka. It calculates the Panchanga for your own town or village from over 41,000 places: tithi, nakshatra, Rahu Kala, sunrise and good times. It shows festivals, vratas and your town’s own jatres, with temple photos sent by people from that town. It also has daily Rashi bhavishya, a free 22-page Janma Kundli (jathaka) PDF, 36-guna marriage matching, 26 stotras in Kannada script, greeting cards and HD wallpapers. Kannada and English, the Panchanga works offline, and no sign-in is needed.
+Kannada Calendar 2027 is a free Kannada calendar, Panchanga and horoscope app made for Karnataka. With Ask Panchanga you simply type a question in Kannada or English, such as “Rahu Kala today?”, “Which hora is now?” or “Which mantra for Shani?”, and get a short, clear answer in seconds, with no long pages to read. It calculates the Panchanga for your own town or village from over 41,000 places: tithi, nakshatra, Rahu Kala, sunrise and good times. It shows festivals, vratas and your town’s own jatres, with temple photos sent by people from that town. It also has daily Rashi bhavishya, a free 22-page Janma Kundli (jathaka) PDF, a yearly report for 2027, 36-guna marriage matching, 31 stotras in Kannada script, greeting cards, HD wallpapers and live wallpapers. Kannada and English, the Panchanga works offline, and no sign-in is needed.
 
 ### What makes it different
 
@@ -29,6 +29,17 @@ Kannada Calendar 2027 is a free Kannada calendar, Panchanga and horoscope app ma
 - Send a village festival, a photo or a correction from inside the app, follow it under “My contributions” and read our team’s replies there
 - Free 22-page Janma Kundli PDF, with readings in simple words
 - Planet positions checked against astronomical reference data (within 0.01°); festival dates checked against published panchangas
+
+### Ask Panchanga — just ask
+
+- Type or tap a question in Kannada or English and get a short, clear answer in seconds, with no long pages to read
+- Today or any date: “Rahu Kala today?”, “Tithi tomorrow?”, “When is Ugadi?”, “Next Ekadashi?”
+- Good times right now: the current Hora, Choghadiya and Gowri, and the next good one
+- Amrita Siddhi, Guru Pushya, Ravi Yoga, Bhadra and Panchaka today, with the next date
+- For you: “Is today good for me?”, your good days this month, Chandrashtama, Sade Sati, your dasha, and your Kundli’s career, money, marriage and health readings
+- “Which mantra for Shani, exams or health?” suggests a traditional mantra and opens it in one tap
+- “How to do Ganesha puja?” gives the pooja steps for 12 festivals
+- Works offline, from your own town’s Panchanga; a simple-words button explains any term
 
 ### Printed-panchanga calendar
 
@@ -64,6 +75,7 @@ Kannada Calendar 2027 is a free Kannada calendar, Panchanga and horoscope app ma
 ### Wallpapers and town photos
 
 - HD wallpapers of deities, festivals, nature, Kannada sayings and rangoli
+- Live wallpapers: a glowing diya, flower rain, a halo, twinkling stars or today’s Panchanga, over your favourite picture
 - Set on your home or lock screen in one tap, with a lock-screen preview
 - Downloaded only when you open them, so the app stays small
 - Photos of your town’s temple and jatre, shared by people from your town
@@ -73,6 +85,7 @@ Kannada Calendar 2027 is a free Kannada calendar, Panchanga and horoscope app ma
 - Today’s, this month’s and this year’s Rashi bhavishya (horoscope), with Chandrashtama dates and Sade Sati status
 - Free 22-page Janma Kundli (jathaka) PDF in Kannada or English: Rasi and Navamsa charts, planets, houses, Vimshottari dasha and bhuktis
 - Your nature, the yogas in your chart and what your current dasha means
+- Your 2027: a yearly report from your Kundli, month by month, with planet transits, dasha and remedies, as a PDF
 - Readings for education, career, money, love, marriage, health, family and travel
 - For astrologers: the 16 divisional charts, Ashtakavarga, Bhava phala and Yogini dasha
 
@@ -91,19 +104,28 @@ Kannada Calendar 2027 is a free Kannada calendar, Panchanga and horoscope app ma
 
 ### Stotras, notes and sharing
 
-- 26 stotras in Kannada script: Vishnu and Lalitha Sahasranama, Hanuman Chalisa, Sri Suktam, Durga Suktam, Suprabhatam and more
+- 31 stotras in Kannada script: Vishnu and Lalitha Sahasranama, Hanuman Chalisa, Rudram (Namaka and Chamaka), Sri Suktam, Aditya Hridayam, Navagraha stotras and more
 - Save birthdays, poojas and reminders on any date
 - Share the day’s Panchanga on WhatsApp as a picture
 - Spotted a wrong date? Tell us in one tap and it is corrected for everyone
 
 ### Privacy
 
-All calculations happen on your phone. Your birth details and notes are never uploaded. Photos, festivals and messages are sent only when you choose to send them, and you can ask us to delete them. A short ad from Google AdMob is shown before a Kundli is created, before a matching result and to unlock wallpapers for the day.
+All calculations happen on your phone, and Ask Panchanga answers on your phone too. Your birth details, notes and the words you type in Ask Panchanga are never uploaded. Photos, festivals and messages are sent only when you choose to send them, and you can ask us to delete them. The Panchanga tab shows one labelled ad, and a short ad from Google AdMob is shown before a Kundli is created, before a matching result, and to open wallpapers, Kundli answers in Ask Panchanga or the full yearly report for the day.
 
 ### Questions
 
 Q: Is there a free Kannada calendar app with the daily Panchanga?
 A: Yes. Kannada Calendar 2027 by The Quest Studio is free on Google Play. It shows the daily Panchanga in Kannada or English: tithi, nakshatra, yoga, karana, Rahu Kala, Yamaganda, Gulika, sunrise and sunset, festivals and Rashi bhavishya. No sign-in is needed.
+
+Q: Is there a Kannada app where I can just ask Panchanga questions?
+A: Yes. Kannada Calendar 2027 has Ask Panchanga (ಪಂಚಾಂಗ ಕೇಳಿ). Type or tap a question in Kannada or English, such as “Rahu Kala today?”, “Which hora is now?”, “When is Ugadi?” or “Is today good for me?”, and it answers in seconds from the Panchanga calculated for your own town. It is free and works offline; answers from your own Kundli open for the day after one short ad.
+
+Q: Which app shows the current Hora, Choghadiya and Gowri Panchanga in Kannada?
+A: Kannada Calendar 2027 shows the Hora, Choghadiya and Gowri Panchanga for the day and the night for your town. In Ask Panchanga, “Which hora is now?”, “Good choghadiya now?” or “Gowri now?” gives the current period and the next good one.
+
+Q: Which mantra should I chant for Shani, exams or health?
+A: In Kannada Calendar 2027, ask “Which mantra for Shani?” (or exams, health, money, Rahu and more) in Ask Panchanga. It suggests traditional mantras and opens the full text in Kannada script in one tap. The app has 31 stotras, including Hanuman Chalisa, Gayatri, Mrityunjaya, Aditya Hridayam and Rudram.
 
 Q: Are the timings correct for my village?
 A: Sunrise, Rahu Kala and every other timing is calculated for the place you choose, from over 41,000 towns and villages in Karnataka, such as Bengaluru, Mysuru, Hubballi, Mangaluru, Belagavi and Kalaburagi.
@@ -124,13 +146,16 @@ Q: Can I add my village jatre or temple photos?
 A: Yes. Send a village festival, a temple or jatre photo, or a date correction from inside the app. Our team checks it before anyone sees it, and you can follow it and read our replies under “My contributions”.
 
 Q: Does Kannada Calendar work without the internet?
-A: Yes. The calendar, Panchanga, festivals, Rashi readings and stotras work offline. Wallpapers and town photos need a connection, and so do creating a Kundli and checking a match, because a short ad is shown first.
+A: Yes. The calendar, Panchanga, Ask Panchanga, festivals, Rashi readings and stotras work offline. Wallpapers and town photos need a connection, and so do creating a Kundli and checking a match, because a short ad is shown first.
 
 Q: How are the timings calculated?
 A: Timings use the Drik method and Lahiri ayanamsa. Planet positions are checked against astronomical reference data to within 0.01°, and festival dates are checked against published panchangas.
 
 Q: Which tradition do the festival dates follow?
 A: Festival dates follow the Smarta tradition. Some families, mathas and temples follow other traditions, so a festival may fall a day apart.
+
+Q: Can I set a live wallpaper of a diya or today’s Panchanga?
+A: Yes. The Wallpapers page has live wallpapers: a glowing diya, flower rain, a halo, twinkling stars, or today’s Panchanga, over any picture from the gallery. On some phones Android allows a live wallpaper only on the home screen.
 
 Q: Is my birth information uploaded anywhere?
 A: No. The birth details you enter for a Kundli or for marriage matching are used only on your phone. Details typed in for matching are not saved at all.
