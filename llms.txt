@@ -11,6 +11,7 @@ Contact: queststudio.team@gmail.com
 - [PDF Reader & Editor - Velto](https://veeresh-mr.github.io/velto/): Read, edit and scan PDFs on your phone, with documents, spreadsheets and presentations in the same app. Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.velto
 - [Neet Quest: NEET PYQ & Mocks](https://veeresh-mr.github.io/neetquest/): A serious NEET question bank in your pocket, with mock tests that show exactly where your marks are leaking. Google Play: https://play.google.com/store/apps/details?id=com.neetquest.app
 - [Arrow Paint: Pixel Art Puzzle](https://veeresh-mr.github.io/arrow-paint/): Tap the arrows away and watch every level paint a pixel-art picture. Calm, clever and fully playable offline. Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.arrowpuzzle.pixelart.offline.game
+- [PinLens: GPS Map Camera Geotag](https://veeresh-mr.github.io/pinlens/): Every photo shows where and when it was taken: map, address, GPS coordinates, date and time, stamped right on it. Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.pinlens.gpsmapcamera.geotag
 
 ## Kannada Calendar 2027 Panchang
 
@@ -325,3 +326,77 @@ Every arrow carries paint. Tap it, watch it fly off the board and splash its col
 ### Privacy
 
 There is no account. Your progress is saved on your phone. The game is free and supported by ads from Google AdMob.
+
+## PinLens: GPS Map Camera Geotag
+
+Also known as: PinLens GPS Map Camera, GPS Map Camera, Geotag camera, Timestamp camera
+Category: Photography · GPS map camera
+Price: Free
+Web page: https://veeresh-mr.github.io/pinlens/
+Google Play: https://play.google.com/store/apps/details?id=com.thequeststudio.pinlens.gpsmapcamera.geotag
+
+PinLens is a free GPS map camera for Android. Every photo and video gets a clean stamp with a street map, the full address, GPS coordinates, the date and time, so you always have proof of where and when it was taken. It is made for site inspections, construction progress, real estate, field surveys, deliveries, farming, insurance claims, travel and everyday memories. There are no ads and no account, and your photos stay on your phone.
+
+### Location stamp
+
+- Street map of the exact spot, in four map styles
+- Place name and full street address
+- Latitude and longitude in decimal, DMS, DDM, UTM or MGRS
+- Plus Code, date, time and time zone in the format you like
+- Your note, hashtags, project name, "reported by" and your own logo
+
+### More details
+
+- Compass heading, altitude and GPS accuracy
+- Weather, humidity, wind and pressure
+- Saved places: name your sites and they appear when you are there
+
+### 7 stamp styles
+
+- Classic, Signature, Light, Advanced, Compass, Report and Minimal
+- Hold and drag the stamp to any height, so it never covers your subject
+- Change size, opacity and accent colour, and see it live before you shoot
+
+### A real camera
+
+- Zoom dial: slide to any zoom, or tap a number to jump there
+- 0.5x ultra-wide on phones that have one, and pinch to zoom
+- Tap to focus, exposure, flash and torch
+- 4:3, 16:9 and 1:1 photos, with grid and level
+- Self-timer, volume-key shutter and choice of photo quality
+
+### Stamped video
+
+- Record video with the stamp burned in and the clock running live
+- Pause and resume while recording
+
+### Gallery and reports
+
+- Photos grouped by day and place, with search by city, street, note or date
+- Share straight to WhatsApp, email or Drive
+- PDF photo reports with location details
+- KMZ or KML for Google Earth, or a CSV spreadsheet
+
+### Privacy
+
+There is no account and no ads. Your photos and videos stay on your phone and leave it only when you share them. Location is used to make the stamp.
+
+### Questions
+
+Q: Is PinLens free?
+A: Yes. PinLens is free, with no ads and no account.
+
+Q: Does it work without internet?
+A: Yes. GPS coordinates, date and time work offline. The map, address and weather need internet.
+
+Q: Can I move the stamp?
+A: Yes. On the camera screen, hold the stamp and drag it up or down. You can also pick top or bottom in Stamp settings.
+
+Q: Does it stamp videos too?
+A: Yes. Videos get the same stamp, with the clock running live while you record.
+
+Q: Where are my photos saved?
+A: In your phone gallery, in the DCIM/PinLens folder. They leave your phone only when you share them.
+
+Q: Can I make a report from my photos?
+A: Yes. In the gallery, select photos and export a PDF report, KMZ or KML for Google Earth, or a CSV spreadsheet.

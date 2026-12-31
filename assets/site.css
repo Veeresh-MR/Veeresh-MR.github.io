@@ -240,11 +240,13 @@ ul { margin: 0; padding: 0; list-style: none; }
 .tile--velto { --edge: #0c0c10; --edge-hi: #4a0c12; }
 .tile--ap { --edge: #150847; --edge-hi: #3d1ca8; }
 .tile--kc { --edge: #1d0846; --edge-hi: #7a1212; }
+.tile--pl { --edge: #05265e; --edge-hi: #1868d4; }
 
 .ht1 { left: 3%; top: 30%; transform: translateZ(-60px) rotateZ(-9deg) rotateY(16deg); --bob: 9s; --bob-delay: -2s; }
 .ht2 { left: 35%; top: 3%; transform: translateZ(10px) rotateZ(7deg) rotateY(-10deg); --bob: 10s; }
 .ht3 { left: 62%; top: 34%; transform: translateZ(-30px) rotateZ(10deg) rotateY(-14deg); --bob: 8.5s; --bob-delay: -4s; }
 .ht4 { left: 29%; top: 58%; transform: translateZ(90px) rotateZ(-4deg) rotateX(8deg); --bob: 8s; --bob-delay: -5s; }
+.ht5 { left: 70%; top: -4%; transform: translateZ(-90px) rotateZ(8deg) rotateY(-16deg); --bob: 9.5s; --bob-delay: -3s; }
 
 /* Hero entrance: tiles rise out of depth, one after another. */
 .js .stage .enter { opacity: 0; transform: translateZ(-260px) rotateX(48deg); }
@@ -253,6 +255,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .js .stage.is-in .ht2 .enter { transition-delay: 0.25s; }
 .js .stage.is-in .ht3 .enter { transition-delay: 0.4s; }
 .js .stage.is-in .ht4 .enter { transition-delay: 0.55s; }
+.js .stage.is-in .ht5 .enter { transition-delay: 0.7s; }
 
 @keyframes bob {
   0%, 100% { transform: translate3d(0, 0, 0) rotateX(0deg); }
